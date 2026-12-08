@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">धनवर्षा 2.o</string>
+    <string name="app_subtitle">Premium Golden Edition</string>
+    <string name="nav_dashboard">डैशबोर्ड</string>
+    <string name="nav_ledger">पासबुक</string>
+    <string name="nav_accounts">खाते</string>
+    <string name="nav_wealth">संपत्ति</string>
+    <string name="nav_more">अधिक</string>
+    <string name="press_back_again_exit">बाहर निकलने के लिए फिर से Back दबाएं</string>
+    <string name="privacy_hidden">₹ ••••••</string>
+</resources>

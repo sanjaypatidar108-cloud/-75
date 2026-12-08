@@ -1,0 +1,6 @@
+{
+  "name": "धनवर्षा 2.o",
+  "description": "100% offline-first personal & family wealth ledger — Premium Golden Edition with Universal Golden Calculator, 9 Money Jars, Investments, Loans, Insurance, Panchang, MPIN/Biometric security, and AES-256 Vault Backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
